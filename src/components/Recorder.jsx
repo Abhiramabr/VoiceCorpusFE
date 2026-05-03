@@ -48,7 +48,7 @@ function Recorder({ user, text, onSuccess }) {
 
       const mediaRecorder = new MediaRecorder(stream, {
         mimeType: 'audio/webm;codecs=opus',
-        audioBitsPerSecond: 32000,
+        audioBitsPerSecond: 128000,
       });
       mediaRecorderRef.current = mediaRecorder;
       chunks.current = [];
